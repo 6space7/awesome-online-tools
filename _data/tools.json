@@ -1416,6 +1416,14 @@
     "url": "https://calendly.com/"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Turns any file into a link that recipients open without an account, with a QR code; free up to 10 MB, paid plans from $3/month.",
+    "featured": false,
+    "name": "FileToLink",
+    "pricing": "Freemium",
+    "url": "https://filetolink.app/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free learning platform with courses, lessons and practice exercises in math, science, computing, humanities and more for all ages.",
     "featured": false,
